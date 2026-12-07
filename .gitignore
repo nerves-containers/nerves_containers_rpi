@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: None
+# SPDX-License-Identifier: CC0-1.0
+
 # The directory Mix will write compiled artifacts to.
 /_build/
 
@@ -22,3 +25,5 @@ erl_crash.dump
 /.nerves
 .DS_*
 ._*
+/fwup.conf
+/checksum.exs
